@@ -3,6 +3,9 @@
 Αναζήτηση ερωτημάτων στο FAISS index και εξαγωγή αποτελεσμάτων σε TREC format.
 """
 
+# IMPORTANT: torch must be imported FIRST to fix DLL loading order issue on Windows
+import torch
+
 import pandas as pd
 import numpy as np
 import json
@@ -10,12 +13,12 @@ from sentence_transformers import SentenceTransformer
 import faiss
 
 # Paths
-QUERIES_FILE = "C:/Users/vassi/OneDrive/Desktop/ergasia/data/queries.csv"
-INDEX_FILE = "C:/Users/vassi/OneDrive/Desktop/ergasia/data/faiss_index.bin"
-DOC_IDS_FILE = "C:/Users/vassi/OneDrive/Desktop/ergasia/data/doc_ids.json"
+QUERIES_FILE = "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise/data/queries.csv"
+INDEX_FILE = "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise/data/faiss_index.bin"
+DOC_IDS_FILE = "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise/data/doc_ids.json"
 
 # Output paths
-OUTPUT_DIR = "C:/Users/vassi/OneDrive/Desktop/ergasia"
+OUTPUT_DIR = "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise"
 RESULTS_TOP20 = f"{OUTPUT_DIR}/semantic_results_top20.txt"
 RESULTS_TOP30 = f"{OUTPUT_DIR}/semantic_results_top30.txt"
 RESULTS_TOP50 = f"{OUTPUT_DIR}/semantic_results_top50.txt"

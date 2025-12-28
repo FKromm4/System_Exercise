@@ -7,24 +7,24 @@ import subprocess
 import os
 
 # --- FILE PATHS ---
-QRELS = "C:/Users/vassi/OneDrive/Desktop/ergasia/data/qrels.txt"
+QRELS = "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise/data/qrels.txt"
 
 SEMANTIC_RESULTS = {
-    "top20": "C:/Users/vassi/OneDrive/Desktop/ergasia/semantic_results_top20.txt",
-    "top30": "C:/Users/vassi/OneDrive/Desktop/ergasia/semantic_results_top30.txt",
-    "top50": "C:/Users/vassi/OneDrive/Desktop/ergasia/semantic_results_top50.txt"
+    "top20": "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise/semantic_results_top20.txt",
+    "top30": "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise/semantic_results_top30.txt",
+    "top50": "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise/semantic_results_top50.txt"
 }
 
 BM25_RESULTS = {
-    "top20": "C:/Users/vassi/OneDrive/Desktop/ergasia/results_top20.txt",
-    "top30": "C:/Users/vassi/OneDrive/Desktop/ergasia/results_top30.txt",
-    "top50": "C:/Users/vassi/OneDrive/Desktop/ergasia/results_top50.txt"
+    "top20": "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise/results_top20.txt",
+    "top30": "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise/results_top30.txt",
+    "top50": "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise/results_top50.txt"
 }
 
 # trec_eval path
-TREC_EVAL = "C:/Users/vassi/OneDrive/Desktop/ergasia/trec_eval/trec_eval.exe"
+TREC_EVAL = "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise/trec_eval/trec_eval.exe"
 
-OUTPUT_DIR = "C:/Users/vassi/OneDrive/Desktop/ergasia"
+OUTPUT_DIR = "C:/Users/vassi/OneDrive/Desktop/ergasia/System_Exercise"
 
 def run_trec_eval(qrels, results, output_file):
     """Εκτέλεση trec_eval και αποθήκευση output."""
